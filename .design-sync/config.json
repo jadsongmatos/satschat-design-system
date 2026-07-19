@@ -1,0 +1,19 @@
+{
+  "projectId": "6af13765-ebf6-4dd7-9bad-5c1ec48b0284",
+  "shape": "storybook",
+  "pkg": "satschat-messenger",
+  "entry": "messenger/src/components/storybook/index.ts",
+  "storybookConfigDir": "messenger/.storybook",
+  "storybookStatic": ".design-sync/sb-reference",
+  "readmeHeader": ".design-sync/conventions.md",
+  "componentSrcMap": {
+    "Button": "src/components/storybook/button.tsx",
+    "Combobox": "src/components/storybook/combobox.tsx",
+    "Dialog": "src/components/storybook/dialog.tsx",
+    "Input": "src/components/storybook/input.tsx",
+    "Label": "src/components/storybook/label.tsx",
+    "RadioGroup": "src/components/storybook/radio-group.tsx",
+    "Slider": "src/components/storybook/slider.tsx",
+    "Textarea": "src/components/storybook/textarea.tsx"
+  }
+}
